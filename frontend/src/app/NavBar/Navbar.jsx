@@ -42,8 +42,7 @@ const Navbar = () => {
                     <Link href="/Bookmarks">BookMark</Link>
                    </button> : <button  onClick={handleLogin}>
                     Login
-                     {/* <Link href="/Login">Login</Link> */}
-                   </button>}
+                     </button>}
                </div>
                   <div className={styles.loginWrapper}>
                      {isLoggedIn ? <button  onClick={handleLogout}>

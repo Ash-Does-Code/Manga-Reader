@@ -16,6 +16,7 @@ const SENDGRID_API_KEY= process.env.SENDGRID_API_KEY;
 sgMail.setApiKey(SENDGRID_API_KEY);
 
 const app=express();
+
 const store=new MongoDBStore({
   uri:'mongodb://localhost:27017/manga-app',
   collection:'sessions'
@@ -23,7 +24,7 @@ const store=new MongoDBStore({
 
 app.use(cors({
   origin: 'http://localhost:3000',
-    credentials: true
+  credentials: true
 }));
 
 app.use(express.json());
